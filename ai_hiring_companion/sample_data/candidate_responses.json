@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Aisha",
+    "answers": {
+      "MCQ-1": "I would track ROAS and CPA with conversion trend by cohort.",
+      "SA-1": "First I'd prioritize campaign planning, A/B testing velocity, and stakeholder management with weekly impact reviews.",
+      "SCEN-1": "My framework: root cause segmentation, then hypothesis generation, experiment design, and stakeholder alignment.",
+      "TASK-1": "I would find the anomaly vs baseline, propose intervention on underperforming audience, and estimate expected impact."
+    }
+  },
+  {
+    "name": "Rohan",
+    "answers": {
+      "MCQ-1": "Maybe impressions and clicks.",
+      "SA-1": "I would communicate clearly and deliver tasks quickly.",
+      "SCEN-1": "I will investigate and talk to team.",
+      "TASK-1": "Check data and improve campaign."
+    }
+  }
+]
